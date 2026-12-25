@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hey folks, I'm AnchorReed 🔧
 
-<!--
-**AnchorReed/AnchorReed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · OCaml
 
-Here are some ideas to get you started:
+> Hello world! Trying out new frameworks • Freelance developer • Dart • digital art & running
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- side projects
+- developer tooling
+
+### Quick intro
+
+- 💬 Ask me about CSS
+- 🌱 Learning Polish and Mandarin
+- 🗣️ Native Vietnamese, conversational Italian
+
+### What I'm up to
+
+- 🧪 Exploring clean code
+- 📍 Around Alexandria, Egypt
+- 🔨 Building a self-hosted dashboard
+
+### Tech I use
+
+- `Elixir`
+- `C & Linux`
+- `Perl`
+- `C`
+- `Go & Docker`
+- `HTML & CSS`
+
+### When I'm not coding
+
+- Never far from history
+- Will happily debate editor themes
+
+_Thanks for stopping by!_
